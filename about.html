@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Me</title>
+  <title>About - Edoardo's webpage</title>
 
   <link href="custom.css" rel="stylesheet">
   <!-- Bootstrap CSS -->
@@ -11,9 +11,11 @@
 </head>
 <body>
   <!-- Navigation Bar -->
-  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <nav class="navbar navbar-expand-lg navbar-light bg-primary">
     <div class="container">
-      <a class="navbar-brand" href="index.html">My Webpage</a>
+        <a class="navbar-brand" href="index.html">
+            <img src="my_logo_primary.png" alt="My Logo" height="40">
+        </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -21,6 +23,9 @@
         <ul class="navbar-nav">
           <li class="nav-item">
             <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="research.html">Research</a>
           </li>
           <li class="nav-item">
             <a class="nav-link" href="blog.html">Blog</a>
@@ -31,14 +36,19 @@
   </nav>
 
   <!-- About Me Section -->
-  <section id="about" class="py-5 bg-light">
+  <section id="about" class="py-5" style="background-color: var(--bg-color);">
     <div class="container">
       <h2 class="mb-4">About Me</h2>
-      <p style="color: var(--primary-color);">
+      <p style="color: var(--text-color);">
         Hello, I'm Edoardo. Welcome to my simple webpage. I love web development and learning new technologies.
         This is a brief introduction to who I am and what I do.
       </p>
-      <button class="btn btn-primary" style="background-color: var(--primary-color); border-color: var(--primary-color);">Click Me</button>
+    <figure class="mt-5">
+        <img src="me_board.jpg" alt="My Picture" style="max-width: 500px;">
+        <figcaption>How to recognize me.</figcaption>
+      </figure>
+        <!-- Modified button with an external link -->
+    <a class="btn btn-primary my-4" href="https://www.youtube.com/watch?v=1MVw4dMq8Bk" target="_blank" style="background-color: var(--primary-color); border-color: var(--primary-color);">Click here to see me in action</a>
     </div>
   </section>
 
